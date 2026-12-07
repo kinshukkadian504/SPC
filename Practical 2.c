@@ -1,23 +1,12 @@
+// Include standard input/output functions
 #include <stdio.h>
 
-int main() {
-    int marks;
-    char grade;
-    printf("Enter marks (0-100): ");
-    scanf("%d", &marks);
-    if (marks >= 90) grade = 'A';
-    else if (marks >= 75) grade = 'B';
-    else if (marks >= 60) grade = 'C';
-    else if (marks >= 40) grade = 'D';
-    else grade = 'F';
-
-    printf("Grade: %c - ", grade);
-    switch (grade) {
-        case 'A': printf("Excellent\n"); break;
-        case 'B': printf("Very Good\n"); break;
-        case 'C': printf("Good\n"); break;
-        case 'D': printf("Pass\n"); break;
-        default: printf("Fail\n");
-    }
+// The main() function is the mandatory entry point of the program.
+// 'int' indicates that this function will return an integer value to the operating system.
+int main() 
+{
+    // printf is a built-in function that outputs text to the screen
+    printf("Hello, C!");
+    // Returning 0 conventionally signals that the program executed successfully
     return 0;
 }
